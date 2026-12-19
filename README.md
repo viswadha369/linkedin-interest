@@ -17,7 +17,7 @@ Opens each company page's Jobs tab in a real Chrome window and clicks
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/linkedin-interest.git
+git clone https://github.com/viswadha369/linkedin-interest.git
 cd linkedin-interest
 python3 -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
