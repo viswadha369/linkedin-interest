@@ -98,3 +98,21 @@ Re-running skips companies already marked `clicked` or `already_interested`.
 ## Privacy
 
 `companies.txt`, `results.csv`, `shots/` and your login profile are git-ignored and stay on your machine.
+
+## Adding companies by name
+
+If you only have company names (not LinkedIn slugs), put one name per line in a
+text file and run:
+
+```bash
+python resolve.py companies_all_names.txt
+```
+
+It searches LinkedIn for each name, appends the first company result's slug to
+`companies.txt` (skipping duplicates) and records `name,slug` in `resolved.csv`.
+Review `resolved.csv` afterwards: the first search result is not always the
+right company.
+
+`companies_all_names.txt` combines
+[moreThanFAANGM](https://github.com/Kaustubh-Natuskar/moreThanFAANGM) and the
+[Screener.in Indian IT companies list](https://www.screener.in/market/IN08/).

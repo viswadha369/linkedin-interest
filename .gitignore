@@ -4,3 +4,7 @@ shots/
 results.csv
 companies.txt
 .DS_Store
+resolved.csv
+debug/
+run.log
+results_run*.csv
