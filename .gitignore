@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+shots/
+results.csv
+companies.txt
+.DS_Store
