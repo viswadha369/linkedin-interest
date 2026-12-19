@@ -473,9 +473,7 @@ Sagility
 Black Box
 Cyient
 KPIT Technologi.
-Fractal Analyt.
 Zensar Tech.
-Amagi Media Labs
 ESDS Software
 ASM Technologies
 E2E Networks
