@@ -116,3 +116,9 @@ right company.
 `companies_all_names.txt` combines
 [moreThanFAANGM](https://github.com/Kaustubh-Natuskar/moreThanFAANGM) and the
 [Screener.in Indian IT companies list](https://www.screener.in/market/IN08/).
+
+## Project notes
+
+Current state, setup on a new machine, and the planned `rank.py` tool are in
+[`.kiro/steering/project-context.md`](.kiro/steering/project-context.md).
+Kiro loads that file automatically when you open this folder.
